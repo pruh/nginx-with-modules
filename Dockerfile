@@ -29,7 +29,7 @@ RUN apk add --no-cache --virtual .build-deps \
   gcc=15.2.0-r5 \
   musl-dev=1.2.6-r3 \
   make=4.4.1-r4 \
-  openssl-dev=3.5.9-r1 \
+  openssl-dev=3.5.10-r0 \
   pcre2-dev=10.49-r0 \
   zlib-dev=1.4-r0 \
   linux-headers=7.0.0-r1

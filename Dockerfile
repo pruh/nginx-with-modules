@@ -27,7 +27,7 @@ RUN wget -q "https://nginx.org/download/nginx-${NGINX_VERSION}.tar.gz" -O nginx.
 # Match the dependencies used by the official nginx Alpine build.
 RUN apk add --no-cache --virtual .build-deps \
   gcc=15.2.0-r5 \
-  musl-dev=1.2.6-r3 \
+  musl-dev=1.2.6-r5 \
   make=4.4.1-r4 \
   openssl-dev=3.5.10-r0 \
   pcre2-dev=10.49-r0 \
